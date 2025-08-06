@@ -1,0 +1,54 @@
+[project]
+name = "kitten-tts"
+version = "0.1.0"
+description = "A high-quality text-to-speech API built with FastAPI and KittenTTS"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+keywords = ["tts", "text-to-speech", "api", "fastapi", "kittentts"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "fastapi>=0.116.1",
+    "uvicorn[standard]>=0.35.0",
+    "python-multipart>=0.0.20",
+    "soundfile>=0.13.1",
+    "numpy>=2.3.0",
+    "pydantic>=2.11.0",
+    "requests>=2.32.0",
+]
+
+
+
+
+
+[project.urls]
+Homepage = "https://github.com/yourusername/kitten-tts"
+Repository = "https://github.com/yourusername/kitten-tts"
+Issues = "https://github.com/yourusername/kitten-tts/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+
+
+[tool.uv.sources]
+kittentts = { url = "https://github.com/KittenML/KittenTTS/releases/download/0.1/kittentts-0.1.0-py3-none-any.whl" }
